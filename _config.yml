@@ -1,0 +1,6 @@
+title: "Эдем — Дневник разработки"
+description: "Хронология создания игры на стыке глобальной стратегии, тактики и выживания от первого лица."
+baseurl: "/edem-devlog"
+url: "https://github.io"
+theme: minima
+markdown: kramdown
